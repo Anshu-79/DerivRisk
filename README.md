@@ -1,4 +1,4 @@
-# Derivatives Pricing and Risk Library (`derivrisk`)
+# Derivatives Pricing and Risk Library (`Derivrisk`)
 
 A Python library for equity derivatives pricing, risk measurement, and model validation.
 
